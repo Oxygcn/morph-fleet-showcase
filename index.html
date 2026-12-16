@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OxyFleet — Manhattan dispatch by OxyTeam</title>
+    <meta
+      name="description"
+      content="Follow a Manhattan delivery through dispatch, driver pickup and customer tracking in an interactive logistics simulator."
+    />
+    <meta
+      property="og:image"
+      content="https://oxygcn.github.io/oxyfleet-showcase/dispatch.jpg"
+    />
+    <meta property="og:title" content="OxyFleet — One delivery, three views" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"
+        ><img src="mark.svg" width="38" alt="" />OxyFleet</a
+      >
+      <nav>
+        <a href="#roles" data-ru="Обзор">Walkthrough</a
+        ><a href="https://github.com/Oxygcn/oxyfleet-showcase">GitHub ↗</a
+        ><a id="lang" href="?lang=ru">RU</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="intro">
+          <small
+            ><i></i
+            ><span data-ru="Манхэттен · Симулятор доставки"
+              >Manhattan · Delivery simulator</span
+            ></small
+          >
+          <h1 data-ru="Один заказ.<br><b>Три роли.</b>">
+            One delivery.<br /><b>Three views.</b>
+          </h1>
+          <p
+            data-ru="Назначьте водителя, пройдите маршрут по Манхэттену и посмотрите, как меняется статус заказа у клиента."
+          >
+            Assign a driver, follow the van across Manhattan and see the
+            delivery update on the customer’s screen.
+          </p>
+          <div class="actions">
+            <a class="cta" href="demo.html" data-ru="Открыть демо ↗"
+              >Launch demo ↗</a
+            ><button id="watch">
+              <svg width="15" height="16" viewBox="0 0 15 16">
+                <path d="M2 1L14 8 2 15Z" fill="currentColor" /></svg
+              ><span data-ru="Ролик · 15 с">Watch film · 15s</span>
+            </button>
+          </div>
+        </div>
+        <figure>
+          <img src="map.jpg" alt="Chelsea Market to East Village" />
+          <figcaption>
+            <a href="https://openfreemap.org/">OpenFreeMap</a> · ©
+            <a href="https://openmaptiles.org/">OpenMapTiles</a> · ©
+            <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
+          </figcaption>
+          <div class="tag">
+            OF–1048 &nbsp; / &nbsp; <span data-ru="В пути">In transit</span>
+          </div>
+        </figure>
+      </section>
+      <article id="roles">
+        <small data-ru="Интерактивная демонстрация"
+          >Interactive walkthrough</small
+        >
+        <h2 data-ru="Пройдите весь маршрут">Follow the handoff</h2>
+        <div id="roleswitch">
+          <button data-ru="01 Диспетчер">01 Dispatch</button
+          ><button data-ru="02 Водитель">02 Driver</button
+          ><button data-ru="03 Клиент">03 Tracking</button>
+        </div>
+        <div class="note">
+          <p id="desc"></p>
+          <a id="open" data-ru="Открыть экран ↗">Open view ↗</a>
+        </div>
+        <a id="screen"
+          ><img src="dispatch.jpg" alt="Dispatch" width="1440" height="910"
+        /></a>
+        <p
+          class="fine"
+          data-ru="Демо на английском. Используйте вымышленные данные. Заказы синхронизируются между вкладками одного браузера. Движение машин, время и расходы смоделированы."
+        >
+          Use fictional data. Orders sync across tabs in the same browser
+          profile. Vehicle movement, travel times and fuel costs are simulated.
+        </p>
+      </article>
+    </main>
+    <footer>
+      <span>OxyFleet / OxyTeam</span
+      ><a href="oxyfleet.mp4" data-ru="Смотреть MP4 ↗">Open MP4 ↗</a
+      ><a
+        href="https://github.com/Oxygcn/oxyfleet-showcase"
+        data-ru="О проекте ↗"
+        >Project notes ↗</a
+      >
+    </footer>
+    <dialog>
+      <button id="close" aria-label="Close">×</button
+      ><video
+        controls
+        playsinline
+        preload="none"
+        poster="dispatch.jpg"
+        src="oxyfleet.mp4"
+      ></video>
+    </dialog>
+    <script src="site.js"></script>
+  </body>
+</html>
