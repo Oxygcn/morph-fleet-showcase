@@ -1,10 +1,10 @@
-# OxyFleet by OxyTeam
+# Morph Fleet by Morph
 
-**[Launch the showcase](https://oxygcn.github.io/oxyfleet-showcase/)** · [Try dispatch](https://oxygcn.github.io/oxyfleet-showcase/demo.html) · [Watch the 15-second film](https://oxygcn.github.io/oxyfleet-showcase/oxyfleet.mp4) · [По-русски](README.ru.md)
+**[Launch the showcase](https://oxygcn.github.io/morph-fleet-showcase/)** · [Try dispatch](https://oxygcn.github.io/morph-fleet-showcase/demo.html) · [Watch the 19-second film](https://oxygcn.github.io/morph-fleet-showcase/MorphFleet.mp4) · [По-русски](README.ru.md)
 
-[![Manhattan dispatch with a delivery from Chelsea Market to East Village](dispatch.jpg)](https://oxygcn.github.io/oxyfleet-showcase/demo.html)
+[![Manhattan dispatch with a delivery from Chelsea Market to East Village](dispatch.jpg)](https://oxygcn.github.io/morph-fleet-showcase/demo.html)
 
-Follow one Manhattan delivery across three screens. OxyFleet is an interactive portfolio demo with 18 stops, 12 drivers and a simulated fleet.
+Follow one Manhattan delivery across three screens. Morph Fleet is an interactive portfolio demo with 18 stops, 12 drivers and a simulated fleet.
 
 ## Try a delivery
 
@@ -13,7 +13,7 @@ Follow one Manhattan delivery across three screens. OxyFleet is an interactive p
 3. Switch the first tab to **Driver**, confirm pickup and complete the delivery. Watch the second tab update.
 4. Check **Analytics** for fleet availability, planned distance and estimated fuel. Use the reset arrow to restore sample orders.
 
-Jump directly to the seeded order in [Dispatch](https://oxygcn.github.io/oxyfleet-showcase/demo.html#dispatch/1048), [Driver](https://oxygcn.github.io/oxyfleet-showcase/demo.html#driver/1048) or [Tracking](https://oxygcn.github.io/oxyfleet-showcase/demo.html#tracking/1048).
+Jump directly to the seeded order in [Dispatch](https://oxygcn.github.io/morph-fleet-showcase/demo.html#dispatch/1048), [Driver](https://oxygcn.github.io/morph-fleet-showcase/demo.html#driver/1048) or [Tracking](https://oxygcn.github.io/morph-fleet-showcase/demo.html#tracking/1048).
 
 ## How it works
 

@@ -1,8 +1,8 @@
-# OxyFleet от OxyTeam
+# Morph Fleet от Morph
 
-**[Открыть витрину](https://oxygcn.github.io/oxyfleet-showcase/?lang=ru)** · [Демо](https://oxygcn.github.io/oxyfleet-showcase/demo.html) · [Ролик, 15 секунд](https://oxygcn.github.io/oxyfleet-showcase/oxyfleet.mp4) · [English](README.md)
+**[Открыть витрину](https://oxygcn.github.io/morph-fleet-showcase/?lang=ru)** · [Демо](https://oxygcn.github.io/morph-fleet-showcase/demo.html) · [Ролик, 19 секунд](https://oxygcn.github.io/morph-fleet-showcase/MorphFleet.mp4) · [English](README.md)
 
-[![Панель диспетчера](dispatch.jpg)](https://oxygcn.github.io/oxyfleet-showcase/demo.html)
+[![Панель диспетчера](dispatch.jpg)](https://oxygcn.github.io/morph-fleet-showcase/demo.html)
 
 Интерактивная демонстрация доставки по Манхэттену с 18 точками и 12 водителями.
 

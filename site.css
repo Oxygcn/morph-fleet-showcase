@@ -305,3 +305,5 @@ video {
     width: 100%;
   }
 }
+
+header .brand{font-weight:540;gap:.32em;letter-spacing:-.055em}header .brand img{width:4.15em}@media(max-width:540px){header .brand{font-size:19px}}
